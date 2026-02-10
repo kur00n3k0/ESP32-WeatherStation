@@ -1,0 +1,27 @@
+#pragma once
+
+#include <Arduino.h>
+
+// WiFi credentials
+const char* ssid = "";
+const char* password = "";
+
+// OpenWeatherMap API settings
+const char* apiKey = ""; 
+
+// Set your coordinates
+const float latitude = 0;
+const float longitude = 0;
+
+// API endpoint
+const char API_ENDPOINT[] PROGMEM = "https://api.openweathermap.org/data/2.5/weather";
+
+// NTP
+const char NTP_SERVER[] PROGMEM = "pool.ntp.org";
+const int DAYLIGHT_OFFSET_SEC = 0;
+
+// Timing constants
+const unsigned long UPDATE_INTERVAL_MS = 600000UL; // 10 minutes
+const uint8_t MAX_WIFI_ATTEMPTS = 20;
+const uint8_t MAX_NTP_ATTEMPTS = 20;
+const uint16_t WIFI_TIMEOUT_MS = 500;
